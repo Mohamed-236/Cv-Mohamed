@@ -1,0 +1,186 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* CV CONTAINER */
+.cv {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    gap: 25px;
+    background: #1e3a8a;
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.photo img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #fff;
+}
+
+.info h1 {
+    font-size: 28px;
+    color: #fff;
+}
+
+.info h2 {
+    font-size: 16px;
+    margin: 5px 0;
+    font-weight: 600;
+    color: #e0e0ff;
+}
+
+.objectif {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #dcdcff;
+}
+
+/* CONTACT */
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 15px 0;
+    font-size: 13px;
+    color: #333;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #1e3a8a;
+}
+
+/* MAIN CONTENT */
+.content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* LEFT COLUMN */
+.left {
+    background: #f0f4ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SUBSECTION HEADINGS */
+.left h4 {
+    font-size: 14px;
+    color: #1e3a8a;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+/* SECTION HEADINGS */
+section h3 {
+    font-size: 16px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* LISTS WITH COLORED BULLETS */
+section ul {
+    list-style: none;
+    font-size: 14px;
+}
+
+section ul li {
+    position: relative;
+    padding-left: 15px;
+    margin-bottom: 8px;
+}
+
+section ul li::before {
+    content: "•";
+    color: #1e3a8a;
+    position: absolute;
+    left: 0;
+}
+
+/* PROJECTS */
+.project {
+    background: #f9f9f9;
+    padding: 10px 15px;
+    border-left: 4px solid #1e3a8a;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.project h4 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.project p {
+    font-size: 13px;
+    color: #444;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .content {
+        grid-template-columns: 1fr;
+    }
+    .photo img {
+        width: 120px;
+        height: 120px;
+    }
+    .left {
+        margin-bottom: 20px;
+    }
+}
+
+
+.content {
+    display: table;
+    width: 100%;
+}
+
+.left, .right {
+    display: table-cell;
+    vertical-align: top;
+    padding: 10px;
+}
+
+.left {
+    width: 35%; /* Colonne gauche */
+    background: #f0f4ff;
+}
+
+.right {
+    width: 65%; /* Colonne droite */
+}
